@@ -1,6 +1,6 @@
 
 # Windows
-setwd("C:/Users/laura/Documents/PhD_Penn_State/Classes/Reproducible_Data/Week_13/neo-streams")
+setwd("C:/Users/laura/Documents/PhD_Penn_State/Classes/Reproducible_Data/Week_13/neon-streams")
 
 getwd()
 
